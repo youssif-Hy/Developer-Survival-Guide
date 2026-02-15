@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">واجهة مستخدم واحدة</string>
+    <string name="dsg_det">A developer does not sleep,\nhe simply enters Sleep Mode.\n\nHe is not late,\nhe is just recalculating time\nafter a long debugging session.\n\nThe problem is not the code,\nit is the universe…\nor maybe just\na missing semicolon.\n\nIf the code works\nfrom the first run,\npause for a moment.\nSomething suspicious is happening.\n\nCoffee is the fuel.\nStackOverflow is the mentor.\nYouTube is the emergency plan.\n\nA developer never says “impossible.”\nHe says,\n“Let me Google it.”\n\nEvery error is a lesson.\nEvery bug is a challenge.\nEvery project is a new version of yourself.\n\nAnd if they ask,\n“How do you survive?”\n\nTell them:\nWe don’t survive…\nWe just press Run again.</string>
+    <string name="writer_name">Written by : Youssef Harby</string>
+    <string name="gmail"><u>youssif2371@gmail.com</u></string>
+</resources>
