@@ -4,73 +4,70 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
-<androidx.constraintlayout.widget.ConstraintLayout
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:paddingVertical="20dp"
-    tools:context=".MainActivity"
-    android:id="@+id/main">
 
-    <ImageView
-        android:id="@+id/background"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:src="@drawable/backgrond_app_1"
-        android:alpha="0.50"
-        />
-
-    <TextView
-        android:id="@+id/text_detal"
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="16dp"
-        android:layout_marginTop="16dp"
-        android:text="@string/dsg_det"
-        android:textSize="22sp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.0"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/GSD_icon"
-        android:textColor="#000"
-        />
+        android:paddingVertical="20dp"
+        tools:context=".MainActivity">
 
-    <ImageView
-        android:id="@+id/GSD_icon"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        app:layout_constraintTop_toTopOf="parent"
-        android:src="@drawable/dsg_photo2"
-        />
-    <TextView
-        android:drawableStart="@drawable/edit"
-        android:drawableTint="#633D2E"
-        android:id="@+id/Writer_text"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@id/text_detal"
-        android:text="@string/writer_name"
-        android:layout_marginTop="8dp"
-        android:textSize="24sp"
-        android:layout_marginHorizontal="16dp"
-        android:drawablePadding="8dp"
-        android:textColor="#000"
-        />
-    <TextView
-        android:id="@+id/con_text"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:drawableStart="@drawable/baseline_email_24"
-        app:layout_constraintTop_toBottomOf="@id/Writer_text"
-        android:textSize="24sp"
-        android:layout_marginHorizontal="16dp"
-        android:layout_marginTop="8dp"
-        android:text="@string/gmail"
-        app:layout_constraintStart_toStartOf="parent"
-        android:textColor="#0B89C5"
-        android:drawablePadding="8dp"
-        />
+        <ImageView
+            android:id="@+id/background"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alpha="0.50"
+            android:src="@drawable/backgrond_app_1" />
+
+        <TextView
+            android:id="@+id/text_detal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/dsg_det"
+            android:textColor="#000"
+            android:textSize="22sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/GSD_icon" />
+
+        <ImageView
+            android:id="@+id/GSD_icon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/dsg_photo2"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/Writer_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="8dp"
+            android:drawableStart="@drawable/edit"
+            android:drawablePadding="8dp"
+            android:drawableTint="#633D2E"
+            android:text="@string/writer_name"
+            android:textColor="#000"
+            android:textSize="24sp"
+            app:layout_constraintTop_toBottomOf="@id/text_detal" />
+
+        <TextView
+            android:id="@+id/con_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="8dp"
+            android:drawableStart="@drawable/baseline_email_24"
+            android:drawablePadding="8dp"
+            android:text="@string/gmail"
+            android:textColor="#0B89C5"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/Writer_text" />
 
 
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>

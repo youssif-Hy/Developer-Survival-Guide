@@ -1,6 +1,6 @@
 <resources>
-    <string name="app_name">Ui one Screen</string>
-    <string name="dsg_det">المطور لا ينام،\nهو فقط يدخل في Sleep Mode.\n\nهو ليس متأخرًا،\nهو فقط يعيد حساب الوقت\nبعد جلسة Debugging طويلة.\n\nالمشكلة ليست في الكود،\nإنها في الكون…\nأو ربما فقط\nsemicolon مفقودة.\n\nإذا اشتغل الكود\nمن أول Run،\nتوقف لحظة.\nSomething suspicious يحدث.\n\nالقهوة هي الوقود.\nStackOverflow هو المرشد.\nYouTube هو خطة الطوارئ.\n\nالمطور لا يقول “مستحيل.”\nهو يقول،\n“دعني Google it.”\n\nكل Error هو درس.\nكل Bug هو تحدي.\nكل Project هو Version جديدة من نفسك.\n\nوإذا سألوك،\n“كيف تنجو؟”\n\nقل لهم:\nنحن لا ننجو…\nنحن فقط نضغط Run مرة أخرى.</string>
+    <string name="app_name">واجهة مستخدم واحدة</string>
+    <string name="dsg_det">المطور لا ينام،\nهو فقط يدخل في Sleep Mode.\n\nهو ليس متأخرًا،\nهو فقط يعيد حساب الوقت\nبعد جلسة Debugging طويلة.\n\nالمشكلة ليست في الكود،\nإنها في الكون…\nأو ربما فقط\n هناك semicolon   مفقودة.\n\nإذا اشتغل الكود\nمن أول Run،\nتوقف لحظة.\n هناك شيء غير طبيعي يحدث.\n\nالقهوة هي الوقود.\n\u200FStackOverflow هو المعلم.\n\u200FYouTube هو خطة الطوارئ.\n\nالمطور لا يقول “مستحيل.”\nهو يقول،\n“دعني ابحث عنها.”\n\n كل خطأ هو درس.\nكل Bug هو تحدي.\nكل Project هو نسخة جديدة من نفسك.\n\nوإذا سألوك،\n“كيف تنجو؟”\n\nقل لهم:\nنحن لا ننجو\nنحن فقط نضغط Run مرة أخرى.</string>
     <string name="writer_name">كتب بواسطة: يوسف حربي</string>
-    <string name="gmail"><u>youssif2371@gmail.com</u></string>
+    <string name="gmail"><u>\u200Fyoussif2371@gmail.com</u></string>
 </resources>
